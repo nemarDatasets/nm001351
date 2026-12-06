@@ -1,10 +1,39 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Perception of structure-from-motion (PSFM)",
+  "description": "This dataset provides 62-channel, 1000 Hz scalp EEG recorded from 15 participants during a structure-from-motion perceptual decision-making task. Conditions included cued leftward rotation, cued rightward rotation, and ambiguous bistable rotation. The data are epoched, band-pass filtered (0.01-40 Hz), ICA-cleaned recordings converted to BIDS-EEG in BrainVision format from a Science Data Bank release.",
+  "methods_description": "Twenty-two right-handed university students viewed structure-from-motion stimuli with leftward, rightward, or ambiguous bistable rotation while 62-channel EEG was recorded at 1000 Hz. Upstream EEGLAB files were re-referenced, FIR band-pass filtered (0.01-40 Hz), epoched into 3 s epochs, and ICA-cleaned, then converted to BrainVision IEEE_FLOAT_32 BIDS-EEG. Fifteen intact recordings were retained.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Xia Likun": {},
     "Jinhong Ding": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "structure-from-motion"
+    },
+    {
+      "term": "perceptual decision-making"
+    },
+    {
+      "term": "bistable perception"
+    },
+    {
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.57760/sciencedb.32593",
@@ -27,14 +56,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Perception of structure-from-motion (PSFM)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "12.62 GB (32 files)"
   ],
@@ -45,26 +71,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This dataset provides 62-channel, 1000 Hz scalp EEG recorded from 15 participants during visual structure-from-motion perceptual decision-making. Conditions include leftward cued rotation, rightward cued rotation, and ambiguous bistable rotation. The data are epoched, band-pass filtered (0.01-40 Hz) and ICA-cleaned, and were converted from EEGLAB format to BrainVision BIDS-EEG as a derivative of a Science Data Bank release.",
-  "methods_description": "Twenty-two right-handed university students took part in the original study, with IRB approval from Capital Normal University. Upstream EEGLAB recordings were re-referenced, FIR band-pass filtered (0.01-40 Hz), epoched and ICA-cleaned, then converted to de-identified IEEE_FLOAT_32 BrainVision files. One corrupt recording was excluded, leaving 15 participants.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "structure-from-motion"
-    },
-    {
-      "term": "perceptual decision-making"
-    },
-    {
-      "term": "bistable perception"
-    },
-    {
-      "term": "visual motion perception"
-    }
-  ],
-  "source_hash": "c63b488b11603ee48071f1948b85bfa0363bf7345fedbae831f6793d5c00b523"
+  "source_hash": "a9130de563537d49761b22fe91f98c2362f9f5d36d870a9eccf66be350916f71"
 }
