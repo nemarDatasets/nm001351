@@ -1,0 +1,70 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Xia Likun": {},
+    "Jinhong Ding": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.57760/sciencedb.32593",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.isci.2026.115785",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001351",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001351",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Perception of structure-from-motion (PSFM)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "12.62 GB (32 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset provides 62-channel, 1000 Hz scalp EEG recorded from 15 participants during visual structure-from-motion perceptual decision-making. Conditions include leftward cued rotation, rightward cued rotation, and ambiguous bistable rotation. The data are epoched, band-pass filtered (0.01-40 Hz) and ICA-cleaned, and were converted from EEGLAB format to BrainVision BIDS-EEG as a derivative of a Science Data Bank release.",
+  "methods_description": "Twenty-two right-handed university students took part in the original study, with IRB approval from Capital Normal University. Upstream EEGLAB recordings were re-referenced, FIR band-pass filtered (0.01-40 Hz), epoched and ICA-cleaned, then converted to de-identified IEEE_FLOAT_32 BrainVision files. One corrupt recording was excluded, leaving 15 participants.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "structure-from-motion"
+    },
+    {
+      "term": "perceptual decision-making"
+    },
+    {
+      "term": "bistable perception"
+    },
+    {
+      "term": "visual motion perception"
+    }
+  ],
+  "source_hash": "c63b488b11603ee48071f1948b85bfa0363bf7345fedbae831f6793d5c00b523"
+}
