@@ -1,0 +1,29 @@
+{
+  "onset": {
+    "Description": "Event onset relative to start of recording",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "trial_type": {
+    "Description": "Stimulus or response marker in the Perception of Structure-from-Motion (PSFM) paradigm",
+    "Levels": {
+      "1": "PSFM experimental event marker '1'",
+      "2": "PSFM experimental event marker '2'",
+      "3": "PSFM experimental event marker '3'",
+      "4": "PSFM experimental event marker '4'",
+      "77": "PSFM experimental event marker '77'",
+      "88": "PSFM experimental event marker '88'",
+      "99": "PSFM experimental event marker '99'"
+    },
+    "LongName": "Event category"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 500 Hz",
+    "LongName": "Event sample"
+  }
+}

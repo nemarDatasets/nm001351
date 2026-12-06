@@ -1,0 +1,31 @@
+{
+  "Name": "Perception of structure-from-motion (PSFM)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Xia Likun",
+    "Jinhong Ding"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The Institutional Review Board (IRB) at Capital Normal University approved this study."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://www.scidb.cn/detail?dataSetId=f6049300c84740c7bfd67c124c04d102",
+      "DOI": "10.57760/sciencedb.32593",
+      "Version": "V2"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.isci.2026.115785"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework EEGLAB SET to BrainVision BIDS-EEG converter",
+      "Description": "Converted all intact single-file EEGLAB *_after_refer_filter_epoch.set_ICA1.set recordings from ScienceDB 10.57760/sciencedb.32593 V2 into de-identified IEEE_FLOAT_32 BrainVision BIDS-EEG."
+    }
+  ]
+}

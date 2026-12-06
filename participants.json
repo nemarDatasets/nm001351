@@ -1,0 +1,8 @@
+{
+  "handedness": {
+    "Description": "Dominant hand of the participant per inclusion criteria (all participants right-handed)",
+    "Levels": {
+      "R": "Right-handed"
+    }
+  }
+}

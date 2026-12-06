@@ -1,0 +1,26 @@
+{
+  "TaskName": "psfm",
+  "TaskDescription": "Perception of structure-from-motion (PSFM) visual decision-making paradigm with three stimulus conditions: leftward cued rotation, rightward cued rotation, and ambiguous bistable structure-from-motion rotation (Xia & Ding, Science Data Bank V2; Yu et al., iScience 2026).",
+  "EEGPlacementScheme": "10-20",
+  "EEGReference": "re-referenced (upstream EEGLAB after_refer_filter_epoch_ICA1)",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 62,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": "n/a",
+  "SoftwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffHz": 0.01,
+      "HighCutoffHz": 40.0,
+      "FilterType": "FIR bandpass filter and upstream ICA1 artifact removal"
+    }
+  },
+  "RecordingType": "epoched",
+  "RecordingDuration": 3606.0,
+  "InstitutionName": "Capital Normal University",
+  "EpochLength": 3.0
+}
