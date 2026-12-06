@@ -23,7 +23,7 @@
     "LongName": "Event category"
   },
   "sample": {
-    "Description": "Zero-based sample index at 500 Hz",
+    "Description": "Zero-based sample index at 1000 Hz",
     "LongName": "Event sample"
   }
 }
