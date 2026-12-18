@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Perception of structure-from-motion (PSFM)",
-  "description": "This dataset provides 62-channel, 1000 Hz scalp EEG recorded from 15 participants during a structure-from-motion perceptual decision-making task. Conditions included cued leftward rotation, cued rightward rotation, and ambiguous bistable rotation. The data are epoched, band-pass filtered (0.01-40 Hz), ICA-cleaned recordings converted to BIDS-EEG in BrainVision format from a Science Data Bank release.",
-  "methods_description": "Twenty-two right-handed university students viewed structure-from-motion stimuli with leftward, rightward, or ambiguous bistable rotation while 62-channel EEG was recorded at 1000 Hz. Upstream EEGLAB files were re-referenced, FIR band-pass filtered (0.01-40 Hz), epoched into 3 s epochs, and ICA-cleaned, then converted to BrainVision IEEE_FLOAT_32 BIDS-EEG. Fifteen intact recordings were retained.",
+  "description": "This dataset provides 62-channel scalp EEG recorded at 1000 Hz from 15 participants during visual structure-from-motion perceptual decision-making. Conditions comprised cued leftward rotation, cued rightward rotation, and ambiguous bistable rotation. The recordings are epoched, re-referenced, 0.01–40 Hz band-pass filtered and ICA-cleaned, and were converted from the ScienceDB release to BIDS-EEG in BrainVision format.",
+  "methods_description": "Twenty-two right-handed university students viewed structure-from-motion stimuli with leftward, rightward, or ambiguous rotation, and 62-channel EEG was sampled at 1000 Hz. The upstream EEGLAB files were re-referenced, FIR band-pass filtered (0.01–40 Hz), epoched into 3 s segments and ICA-cleaned. Fifteen intact recordings were converted to BrainVision IEEE_FLOAT_32 BIDS-EEG; one corrupt file was excluded.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,9 +24,7 @@
       "term": "bistable perception"
     },
     {
-      "term": "Visual Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+      "term": "visual motion perception"
     },
     {
       "term": "Electroencephalography",
@@ -74,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a9130de563537d49761b22fe91f98c2362f9f5d36d870a9eccf66be350916f71"
+  "source_hash": "142acd1c289a6cc84d5daa19eee8577198fb5028261a6fb66d49aa7df0b53125"
 }
