@@ -27,5 +27,6 @@
       "Name": "nemar-digestion-framework EEGLAB SET to BrainVision BIDS-EEG converter",
       "Description": "Converted all intact single-file EEGLAB *_after_refer_filter_epoch.set_ICA1.set recordings from ScienceDB 10.57760/sciencedb.32593 V2 into de-identified IEEE_FLOAT_32 BrainVision BIDS-EEG."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001351"
 }
